@@ -1,0 +1,95 @@
+{
+  "store_name": "StyleMart",
+  "products": [
+    {
+      "id": "mug-001",
+      "name": "Ceramic Coffee Mug",
+      "description": "Classic ceramic coffee mug with comfortable handle",
+      "price": 299,
+      "currency": "INR",
+      "category": "mug",
+      "colors": ["white", "black", "blue"],
+      "sizes": ["350ml"]
+    },
+    {
+      "id": "mug-002",
+      "name": "Stainless Steel Travel Mug",
+      "description": "Insulated travel mug keeps drinks hot for 6 hours",
+      "price": 599,
+      "currency": "INR",
+      "category": "mug",
+      "colors": ["silver", "black", "red"],
+      "sizes": ["500ml"]
+    },
+    {
+      "id": "tshirt-001",
+      "name": "Basic Cotton T-Shirt",
+      "description": "100% cotton crew neck t-shirt",
+      "price": 499,
+      "currency": "INR",
+      "category": "t-shirt",
+      "colors": ["white", "black", "gray", "navy", "red"],
+      "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+    },
+    {
+      "id": "tshirt-002",
+      "name": "V-Neck T-Shirt",
+      "description": "Slim fit v-neck t-shirt in premium cotton",
+      "price": 649,
+      "currency": "INR",
+      "category": "t-shirt",
+      "colors": ["white", "black", "navy"],
+      "sizes": ["S", "M", "L", "XL"]
+    },
+    {
+      "id": "tshirt-003",
+      "name": "Graphic Print T-Shirt",
+      "description": "Trendy graphic print t-shirt with modern design",
+      "price": 799,
+      "currency": "INR",
+      "category": "t-shirt",
+      "colors": ["black", "white"],
+      "sizes": ["M", "L", "XL"]
+    },
+    {
+      "id": "hoodie-001",
+      "name": "Black Hoodie Premium",
+      "description": "Warm fleece hoodie with kangaroo pocket",
+      "price": 1899,
+      "currency": "INR",
+      "category": "hoodie",
+      "color": "black",
+      "sizes": ["M", "L", "XL"]
+    },
+    {
+      "id": "hoodie-002",
+      "name": "Grey Hoodie Classic",
+      "description": "Classic grey hoodie with soft interior",
+      "price": 1699,
+      "currency": "INR",
+      "category": "hoodie",
+      "color": "grey",
+      "sizes": ["S", "M", "L", "XL"]
+    },
+    {
+      "id": "mug-003",
+      "name": "Color Changing Magic Mug",
+      "description": "Heat-activated color changing ceramic mug",
+      "price": 449,
+      "currency": "INR",
+      "category": "mug",
+      "colors": ["black"],
+      "sizes": ["325ml"]
+    },
+    {
+      "id": "tshirt-004",
+      "name": "Long Sleeve T-Shirt",
+      "description": "Comfortable long sleeve crew neck tee",
+      "price": 699,
+      "currency": "INR",
+      "category": "t-shirt",
+      "colors": ["black", "white", "gray", "burgundy"],
+      "sizes": ["S", "M", "L", "XL", "XXL"]
+    }
+  ]
+}

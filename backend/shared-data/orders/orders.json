@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ORD20251130225415",
+    "status": "CONFIRMED",
+    "created_at": "2025-11-30T22:54:15.724099",
+    "customer_name": "John",
+    "line_items": [
+      {
+        "product_id": "hoodie-001",
+        "product_name": "Black Hoodie Premium",
+        "quantity": 1,
+        "unit_amount": 1899,
+        "size": "M",
+        "subtotal": 1899
+      }
+    ],
+    "total": 1899,
+    "currency": "INR"
+  }
+]
