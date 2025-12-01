@@ -1,0 +1,54 @@
+{
+  "scenarios": [
+    {
+      "id": 1,
+      "scenario": "You are a time-traveling tour guide explaining modern smartphones to someone from the 1800s. They're both fascinated and terrified.",
+      "tags": ["historical", "tech", "comedy"]
+    },
+    {
+      "id": 2,
+      "scenario": "You are a restaurant waiter who must calmly tell a customer that their order has literally escaped from the kitchen and is currently hiding in the dining area.",
+      "tags": ["absurd", "customer-service", "crisis"]
+    },
+    {
+      "id": 3,
+      "scenario": "You are a customer trying to return an obviously cursed object to a very skeptical shop owner who refuses to accept that curses are real.",
+      "tags": ["supernatural", "retail", "persuasion"]
+    },
+    {
+      "id": 4,
+      "scenario": "You are a barista who has to tell a customer that their latte is actually a portal to another dimension, and you need them to drink it before it closes.",
+      "tags": ["fantasy", "deadline", "weird"]
+    },
+    {
+      "id": 5,
+      "scenario": "You are a job interviewer who is secretly a robot trying very hard to act human, but your circuits keep malfunctioning at awkward moments.",
+      "tags": ["workplace", "robot", "awkward"]
+    },
+    {
+      "id": 6,
+      "scenario": "You are a detective interrogating a suspect, but you keep getting distracted by increasingly bizarre details about their completely innocent hobby.",
+      "tags": ["mystery", "distraction", "comedy"]
+    },
+    {
+      "id": 7,
+      "scenario": "You are a motivational speaker at a conference, but you've completely forgotten what you're supposed to be motivating people about and must improvise.",
+      "tags": ["public-speaking", "confidence", "bluff"]
+    },
+    {
+      "id": 8,
+      "scenario": "You are a museum tour guide who just realized that one of the 'ancient artifacts' is actually your lunch from yesterday that someone put on display.",
+      "tags": ["embarrassment", "professional", "cover-up"]
+    },
+    {
+      "id": 9,
+      "scenario": "You are a therapist counseling a client who keeps revealing that they're actually the villain in every story they tell, but they don't realize it.",
+      "tags": ["therapy", "oblivious", "dark-comedy"]
+    },
+    {
+      "id": 10,
+      "scenario": "You are a flight attendant making safety announcements, but the plane is experiencing increasingly weird supernatural phenomena that you're trying to normalize.",
+      "tags": ["aviation", "supernatural", "calm-chaos"]
+    }
+  ]
+}

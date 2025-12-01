@@ -45,6 +45,11 @@ export function useRoom(appConfig: AppConfig) {
         );
 
         try {
+          // Get player name from sessionStorage
+          const playerName = typeof window !== 'undefined' 
+            ? sessionStorage.getItem('improv_player_name') 
+            : null;
+
           const res = await fetch(url.toString(), {
             method: 'POST',
             headers: {
@@ -57,6 +62,7 @@ export function useRoom(appConfig: AppConfig) {
                     agents: [{ agent_name: appConfig.agentName }],
                   }
                 : undefined,
+              player_name: playerName,
             }),
           });
           return await res.json();
